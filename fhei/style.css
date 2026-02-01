@@ -1,0 +1,139 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  text-decoration: none;
+}
+
+.container {
+    max-width: 1180px;
+    margin-inline: auto;
+    padding-inline: 50px;
+    background-color: #feeaea;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 5%;
+    border-radius: 5px;
+    border-right: 2px solid #fcd6d6;
+    border-bottom:2px solid #fcd6d6;
+}
+
+.img-area {
+  padding-left: 5%;
+}
+
+.information-area {
+  padding-right: 5%;
+  gap: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.information-area h2 {
+  font-size: 2rem;
+  color: #5A7ACD;
+}
+
+.information-area p {
+  color: #465C88;
+  font-size: 15px;
+}
+
+.information-area span {
+  font-size: 2rem;
+  color: #ff438f;
+  font-weight: 600;
+}
+
+.information-area a {
+  background-color: #ff438f;
+  text-decoration: none;
+  padding: 8px 18px;
+  border-radius: 5px;
+  color: #fff;
+  transition:.3s ease-out;
+}
+
+.information-area a:hover {
+  background-color: #ff0066;
+}
+
+
+
+/* login form */
+
+.card {
+  background-color: white;
+  width: 300px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  font-family: monospace;
+  margin: 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.147);
+}
+
+.contanier {
+  padding: 20px;
+}
+
+.card h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:linear-gradient(0.25turn, #5e57cd, #af52c1);
+  height: 10vh;
+  border-radius:10px 10px 0 0;
+  color: #fff;
+}
+
+.input-area {
+  display: flex;
+  gap: 15px;
+  flex-direction: column;
+}
+.input-area input { 
+  width: 100%;
+  padding: 12px;
+  border-radius: 15px;
+  border: none;
+  outline: 0.6px solid rgba(0, 0, 0, 0.484);
+}
+
+.forgot-section {
+  margin-top: 10px;
+  font-size: 15px;
+  text-align: center;
+  display: flex;
+  gap: 15px;
+}
+
+.form-btn button {
+  margin-top: 18px;
+  background:linear-gradient(0.25turn, #5e57cd, #af52c1);
+  width: 100%;
+  padding: 11px;
+  border-radius: 15px;
+  border: none;
+  color: #fff;
+  font-size: 18px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.form-btn button:hover {
+  background: transparent;
+  border: 1px solid black;
+  color: #000;
+}
+
+.last-form {
+  margin-top: 12px;
+  font-size: 15px;
+  text-align: center;
+  margin-top: 10px;
+}

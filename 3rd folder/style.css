@@ -1,0 +1,136 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: monospace;
+  font-weight: 600;
+  list-style: none;
+  text-decoration: none;
+}
+
+body {
+  background-color: #20263b;
+  color: #fff;
+}
+
+/* nav bar section start */
+
+.nav-bar {
+  height: 10vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 18%;
+}
+
+.left-nav {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.left-nav .logo {
+  font-size: 2.5rem;
+}
+
+.nav-list ul {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-list ul a {
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.right-nav a {
+  color: #fff;
+  font-size: 1.1rem;
+  margin-right: 20px;
+}
+
+.prime-button {
+  background-color: #2096d7;
+  padding: 13px 25px;
+  color: #fff;
+  outline: none;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.second-button {
+  background-color: transparent;
+  padding: 10px 20px;
+  color: #2096d7;
+  outline: none;
+  border: 1px solid #2096d7;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* nav bar section end */
+
+/* hero section start */
+
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  height: 90vh;
+  padding: 0 9%;
+}
+
+.hero-text {
+  width: 50%;
+  padding: 16% 2%;
+}
+
+.hero-active {
+  color: #2096d7;
+  font-size: 1.1rem;
+}
+
+.hero-text h1 {
+  font-size: 4rem;
+  color: #fff;
+  margin-top: 20px;
+}
+
+.hero-text .hero-pare {
+  color: #fff;
+  font-size: 1.3rem;
+  margin-top: 20px;
+}
+
+.hero-btn {
+  margin-top: 20px;
+}
+
+.hero-image {
+  width: 50%;
+  height: 100%;
+  position: relative;
+}
+
+.hero-image .full-img {
+    height: 400px;
+    z-index: 1;
+    border-radius: 10px;
+    position: absolute;
+    /* top: 18%;
+    left: 35%; */
+    border: 1px solid #ffffff29;
+    object-fit: cover;
+    inset: 18% 35%;
+}
+
+.hero-image .half-img {
+    height: 200px;
+    border-radius: 10px;
+    z-index: 888;
+    position: absolute;
+    border: 1px solid #fff;
+    inset: 60% 20%;
+}
