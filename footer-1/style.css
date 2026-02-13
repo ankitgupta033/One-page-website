@@ -1,0 +1,86 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+
+footer {
+    background-color: #211553;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+.foot-section {
+ display: flex;
+ justify-content: space-between;
+ height: 500px;
+ padding: 5% 8%;
+}
+
+.foot-section .foot {
+
+}
+
+
+.foot-section .foot > h2 {
+    color: #fff;
+    font-family: sans-serif;
+    font-size: 2rem;
+}
+
+.foot-section .foot > p {
+    color: #dad9d9;
+    margin-top: 20px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.foot-section .foot > p:hover {
+    text-decoration: underline;
+}
+
+/* sub footer */
+ 
+
+.sub-footer {
+    background-color: #5b3ea9;
+    height: 100px;
+    width: 100%;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sub-footer .sub-logo {
+    display: flex;
+    gap: 20px;
+}
+
+.sub-footer .sub-logo i {
+    background-color: #2b0497;
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease-out
+}
+
+.sub-footer .sub-logo i:hover {
+    border:2px solid #211553;
+    background-color: transparent;
+}
+
+.sub-footer .sub-text span {
+    font-size: 15px;
+    font-weight: 700;
+    color: #fff;
+
+}

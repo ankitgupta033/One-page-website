@@ -1,0 +1,114 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --margin-min:10px;
+    --margin-max:15px;
+}
+
+a {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      margin-top: var(--margin-min);
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+    font-family: monospace, sans-serif;
+    background-color: #ecebeb;
+}
+
+.card {
+    border: 1px solid #feeeee;
+    display: flex;
+    flex-direction: column;
+    height: 400px;
+    width: 300px;
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px 30px;
+    background-color: #fff;
+}
+
+.or {
+    margin-top: var(--margin-max);
+    text-align: center;
+    color: rgb(51, 47, 47);
+}
+
+.login-btn button {
+    width: 100%;
+    padding: 11px 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    border: 0.6px solid black;
+    margin-top: var(--margin-max);
+    background-color: transparent;
+    transition: 0.3s ease-out;
+}
+
+.login-btn button:hover {
+    background-color: black;
+    color: #fff;
+    border: none;
+    outline: none;
+}
+
+.form-input input{
+     width: 100%;
+    padding: 11px 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    margin-top: var(--margin-min);
+    outline: none;
+    border: none;
+    background-color: #ebe9e9;
+}
+
+.form-input input::placeholder {
+    font-size: 11px;
+    color: #000;
+    font-weight: 200;
+    font-family: sans-serif;
+}
+
+.submit-btn button {
+    width: 100%;
+    padding: 11px 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    margin-top: var(--margin-max);
+    background-color:#000;
+    color: #fff;
+    border: none;
+    outline: none;
+    transition: 0.3s ease-out;
+}
+
+.submit-btn button:hover {
+    background-color: transparent;
+    border: 1px solid black;
+    color: #000;
+}
+
+a {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      margin-top: var(--margin-min);
+}
+
+.last-span {
+    margin-top: var(--margin-max);
+}
+.last-span span{
+    font-size: 12px;
+}
